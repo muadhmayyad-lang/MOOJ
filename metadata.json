@@ -1,0 +1,6 @@
+{
+  "name": "فندق أمواج الساحل | Amwaj Coast Hotel",
+  "description": "موقع فندق أمواج الساحل الفاخر — إقامة ساحلية هادئة بتصميم يجمع بين الأزرق الملكي والأبيض النقي، مع حجز مباشر للأجنحة والغرف والمرافق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
